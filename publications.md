@@ -6,7 +6,7 @@ permalink: /publications/
 
 # Publications
 
-Here is a selection of the various things I have published, including both academic articles and a few less boring pieces that people might actually find not unpleasant to read. I try as much as possible to make my research open access, but if you are struggling with paywalls feel free to [contact]({{ '/contacts/' | relative_url }}) me.
+Here you can find a selection of the things I have published so far, including both academic articles and a few less boring pieces that you might find more even pleasant to read. I try as much as possible to make my research open access but, if you are struggling with paywalls, feel free to [contact]({{ '/contacts/' | relative_url }}) me.
 
 <div class="social-links">
 
@@ -40,6 +40,8 @@ Here is a selection of the various things I have published, including both acade
 ## Reports & Policy Briefs
 
 <div class="pub-list">
+
+<p class="pub-entry">Cannata, G. (2026). <em> <a href="https://dx.doi.org/10.5281/zenodo.22881255.">Learning in Policy Practice: Lessons from EU Energy Efficiency Governance about the Role(s) of Knowledge and Evidence</a></em>. Zenodo, Version V01. </p>
 
 <p class="pub-entry">Petr, B., Čech, T., Frühauf, L., Jusić, M., Kreisinger, J., Reznikow, A., Veselý, A. & Witz, P. (2025). <em> <a href="https://dx.doi.org/10.2760/9257621">Building capacity for evidence-informed policymaking in governance and public administration in a post-pandemic Europe – Country analysis, policy recommendations and implementation roadmap Czech Republic</a></em>. Olajos-Szabó & Cannata, G. (Eds). Publications Office of the European Union, Luxembourg.</p>
 

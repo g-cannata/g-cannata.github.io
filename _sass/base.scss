@@ -203,6 +203,7 @@ a {
 .journal-list {
   display: flex;
   flex-direction: column;
+  margin-top: 2rem;
   gap: 1.8rem;
 }
 
@@ -241,27 +242,63 @@ a {
 }
 
 .journal-header {
-  display: flex;             // Replaces float layout
-  align-items: flex-start;
-  gap: 1.8rem;
-  margin-top: 3rem;
-  margin-bottom: 1.5rem;
+  display: block;
+  margin-top: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.journal-picture {
+  display: block;
+  width: 100%;
+  margin-bottom: 2.5rem;
 }
 
 .journal-banner {
-  width: 180px;
-  height: 180px;
-  object-fit: cover;
+  width: 100%;
+  height: auto;
   border-radius: 8px;
-  flex-shrink: 0;            // Keeps image perfectly square
+  display: block;
 }
 
 .journal-intro {
-  flex: 1;
   h1 {
-    margin-top: 0;
+    margin-top: 2rem;
+    margin-bottom: 0.1rem;
+  }
+
+  .journal-subtitle {
+    margin-top: 0.1rem;
+    color: $color-accent;
+    font-weight: 600;
+    margin-bottom: 1.2rem;
+    text-align: left;
+  }
+
+  .journal-bio {
+    font-size: 0.9rem;
+    margin-bottom: 1.2rem;
   }
 }
+
+.substack-btn {
+  display: inline-block;
+  margin-top: 0.4rem;
+  background-color: $color-decor;
+  color: $color-text;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  padding: 0.65rem 1.3rem;
+  border-radius: 6px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+
+  &:hover {
+    background-color: $color-accent;
+    color: #FFFFFF;
+    transform: translateY(-1px);
+  }
+}
+
 
 // Projects
 
@@ -395,8 +432,20 @@ a {
   }
 
   .journal-header {
-    flex-direction: column;  // Stacks image above text on mobile
+    display: flex;
+    flex-direction: column;
     align-items: center;
+  }
+
+  .journal-picture {
+    width: 180px;
+    margin: 0 auto 1.5rem;
+  }
+
+  .journal-banner {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
   }
 
   .journal-intro {
@@ -404,13 +453,14 @@ a {
     text-align: left;
 
     h1, 
-    p:first-of-type {
+    .journal-subtitle {
       text-align: center;
     }
   }
 
-  .journal-banner {
-    margin: 0 auto 1.5rem;
+  .substack-btn {
+    display: block;
+    text-align: center;
   }
 }
 
