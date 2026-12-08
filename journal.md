@@ -6,9 +6,12 @@ permalink: /journal/
 
 
 <div class="journal-header">
-  <img src="{{ '/assets/images/unmakingbanner.png' | relative_url }}" alt="Policy Unmaking" class="journal-banner">
+  <picture class="journal-picture">
+    <source media="(max-width: 600px)" srcset="{{ '/assets/images/unmaking.png' | relative_url }}">
+    <img src="{{ '/assets/images/unmakingbanner.png' | relative_url }}" alt="Policy Unmaking" class="journal-banner">
+  </picture>
   <div class="journal-intro">
-    <h1>policy (un)making</h1>
+    <h1>Policy (un)making</h1>
     <p style="color: #FFCE19; font-weight: 600;"> A cynical research digest </p>
 
 
