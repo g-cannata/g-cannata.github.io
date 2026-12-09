@@ -7,12 +7,16 @@ title: "Home"
   <img src="{{ '/assets/images/propic_mustard.jpg' | relative_url }}" alt="Giuseppe Cannata" class="home-photo">
   <div class="home-intro">
     
-    <p>Welcome to my (still work-in-progress) personal website. I figured that rather than hosting wmy ramblings and publications on scattered platforms, it was about time to cre my own website, as the cool researcher's playbook requires.
+    Welcome to my (still work-in-progress) personal website. I figured that rather than hosting my ramblings and publications on scattered platforms, it was about time to create my own website, as cool researchers are bound to do.
     
     Here you can find links to my past academic work, ongoing projects, and a few quite random things I have been working on.
-    </p>
+    
+
+    <em> Note: </em> I regard typos as a deliberate act of resistance, which is why they abound here.
   </div>
 </div>
+
+
 
 ## Policy, knowledge and learning
 
